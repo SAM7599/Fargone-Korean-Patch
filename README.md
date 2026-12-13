@@ -1,6 +1,6 @@
 # Fargone 한국어 패치
 
-[![version](https://img.shields.io/badge/패치-v1.0.0-blue)]()
+[![version](https://img.shields.io/badge/패치-v1.0.1-blue)]()
 [![game](https://img.shields.io/badge/게임-0.6.1.5%20Survivors-green)]()
 
 스팀 게임 **[Fargone](https://store.steampowered.com/app/2242100/)** 의 비공식 한국어 패치입니다.
